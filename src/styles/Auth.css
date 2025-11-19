@@ -1,0 +1,30 @@
+/* src/styles/Auth.css */
+.auth-card {
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* Merging Icon with Input Field */
+.input-group-text {
+  border-right: none;
+  background-color: #f8f9fa;
+  color: #6c757d;
+}
+
+.form-control.bg-light {
+  border-left: none;
+  background-color: #f8f9fa;
+}
+
+.form-control:focus {
+  background-color: white;
+  border-color: var(--primary);
+  box-shadow: none;
+}
+
+.form-control:focus + .input-group-text,
+.input-group-text:has(+ .form-control:focus) {
+  background-color: white;
+  border-color: var(--primary);
+}

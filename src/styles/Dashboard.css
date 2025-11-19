@@ -1,0 +1,37 @@
+/* src/styles/Dashboard.css */
+.stat-card {
+  background: white;
+  border-radius: 12px;
+  border: none;
+  transition: transform 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+}
+
+/* MIS Table Styling */
+.table-hover tbody tr:hover {
+  background-color: rgba(0, 102, 204, 0.02);
+}
+
+.badge-soft-success {
+  background-color: rgba(25, 135, 84, 0.1);
+  color: #198754;
+}
+
+.badge-soft-warning {
+  background-color: rgba(255, 193, 7, 0.1);
+  color: #ffc107;
+}
+
+/* Booking Step Wizard */
+.step-indicator {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
